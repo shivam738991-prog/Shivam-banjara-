@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shivam Banjara - Data Scientist</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary": "#213145",
+                      "surface-container-high": "#222a3d",
+                      "surface-container": "#171f33",
+                      "on-primary-fixed": "#001e2f",
+                      "on-primary-container": "#003751",
+                      "tertiary-container": "#8d9db5",
+                      "tertiary-fixed": "#d3e4fe",
+                      "surface-dim": "#0b1326",
+                      "on-surface-variant": "#bec8d2",
+                      "on-primary-fixed-variant": "#004c6e",
+                      "primary-container": "#0ea5e9",
+                      "on-tertiary-container": "#243449",
+                      "on-surface": "#dae2fd",
+                      "outline-variant": "#3e4850",
+                      "on-tertiary-fixed-variant": "#38485d",
+                      "surface-bright": "#31394d",
+                      "on-error-container": "#ffdad6",
+                      "background": "#0b1326",
+                      "secondary-container": "#04b4a2",
+                      "on-background": "#dae2fd",
+                      "secondary-fixed": "#71f8e4",
+                      "on-secondary-fixed": "#00201c",
+                      "outline": "#88929b",
+                      "secondary": "#4fdbc8",
+                      "inverse-primary": "#006591",
+                      "inverse-surface": "#dae2fd",
+                      "tertiary-fixed-dim": "#b7c8e1",
+                      "primary-fixed": "#c9e6ff",
+                      "surface": "#0b1326",
+                      "error-container": "#93000a",
+                      "surface-container-lowest": "#060e20",
+                      "primary-fixed-dim": "#89ceff",
+                      "secondary-fixed-dim": "#4fdbc8",
+                      "inverse-on-surface": "#283044",
+                      "primary": "#89ceff",
+                      "surface-container-highest": "#2d3449",
+                      "on-primary": "#00344d",
+                      "on-secondary": "#003731",
+                      "surface-variant": "#2d3449",
+                      "on-secondary-fixed-variant": "#005048",
+                      "tertiary": "#b7c8e1",
+                      "surface-tint": "#89ceff",
+                      "surface-container-low": "#131b2e",
+                      "on-error": "#690005",
+                      "error": "#ffb4ab",
+                      "on-tertiary-fixed": "#0b1c30",
+                      "on-secondary-container": "#003f38"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "margin-mobile": "20px",
+                      "section-gap": "120px",
+                      "margin-desktop": "64px",
+                      "base": "8px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "JetBrains Mono"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "JetBrains Mono"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            background-image: radial-gradient(theme('colors.surface-container-high') 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        
+        .glass-panel {
+            background-color: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid theme('colors.outline-variant');
+        }
+
+        .text-gradient {
+            background: linear-gradient(90deg, theme('colors.primary'), theme('colors.secondary'));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen font-body-md text-body-md overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl dark:bg-surface/70 border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-20">
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary tracking-tight" href="#">SHIVAM.DS</a>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="font-label-md text-label-md uppercase tracking-wider text-primary border-b-2 border-primary pb-1 active:scale-95 transition-transform" href="#home">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200 hover:text-primary transition-all" href="#about">About</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200 hover:text-primary transition-all" href="#projects">Projects</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200 hover:text-primary transition-all" href="#skills">Skills</a>
+<a class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200 hover:text-primary transition-all" href="#contact">Contact</a>
+</nav>
+<a class="hidden md:inline-flex font-label-md text-label-md uppercase tracking-wider text-on-primary bg-primary hover:bg-primary-fixed transition-colors px-6 py-2.5 rounded-DEFAULT items-center gap-2" href="mailto:sn738991@gmail.com">
+<span class="material-symbols-outlined" style="font-size: 18px;">mail</span>
+                Email Me
+            </a>
+<!-- Mobile Menu Button (Placeholder) -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="min-h-[921px] flex flex-col justify-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative" id="home">
+<div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-background to-background"></div>
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/30 bg-primary/10 mb-6">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Available for New Opportunities</span>
+</div>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-6">
+                    Shivam Banjara:<br/>
+<span class="text-gradient">Turning Data into Insights</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl">
+                    Data Scientist specializing in predictive modeling, machine learning algorithms, and translating complex datasets into actionable strategic intelligence.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center px-8 py-3 bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider rounded-DEFAULT hover:bg-primary-fixed transition-colors" href="#projects">
+                        View Projects
+                    </a>
+<a class="inline-flex items-center justify-center px-8 py-3 glass-panel text-on-surface font-label-md text-label-md uppercase tracking-wider rounded-DEFAULT hover:border-primary/50 hover:bg-surface-container-high transition-all group" href="mailto:sn738991@gmail.com">
+                        Email Me
+                        <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute right-0 bottom-1/4 -z-10 hidden lg:block opacity-40">
+<div class="w-96 h-96 border border-outline-variant/30 rounded-full flex items-center justify-center">
+<div class="w-64 h-64 border border-outline-variant/20 rounded-full flex items-center justify-center">
+<div class="w-32 h-32 border border-primary/20 rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop" id="about">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-5 relative">
+<div class="glass-panel p-2 rounded-xl">
+<img class="w-full h-auto rounded-lg object-cover aspect-[4/5] grayscale hover:grayscale-0 transition-all duration-500" data-alt="A highly detailed portrait or conceptual representation of a data scientist working. The image features a modern, clean, tech-focused aesthetic with deep slate blues and electric teal highlights. The lighting is dramatic yet professional, illuminating complex data visualizations or code subtly reflecting in the environment. High contrast, analytical mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByLKYKX36yZsyhVERZ4s7WEwwsmZeAAZLcWVp4lxzbF4GWYibRxA2m7rPuHbR0O8t3mfATotCpvhv1c6HSDujsjYKUkFgM6Dth3QnbqnhUe67TWkxrpP9L3QKgwwmnUFP-NVMn6MEr24lvS8epF4DDnD-8wcCoaKHZoBOJTgtQ1PFLABILCGH6mfa0o1uSwCTWlTxkJK4CxmfmaoTYQF5wFg2X3I_nbD6_wXeYHNJE6gQasjC0b5yJ"/>
+</div>
+<div class="absolute -bottom-6 -right-6 glass-panel p-4 rounded-lg hidden md:block">
+<div class="font-label-md text-label-md text-secondary mb-1">Analytical Rigor</div>
+<div class="font-body-sm text-on-surface-variant">By Design</div>
+</div>
+</div>
+<div class="lg:col-span-6 lg:col-start-7 mt-12 lg:mt-0">
+<h2 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-4">About Me</h2>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-6">Driven by logic. Powered by data.</h3>
+<div class="space-y-6 text-on-surface-variant font-body-md">
+<p>
+                            I approach complex problems with analytical rigor and a passion for machine learning. My objective is to bridge the gap between raw data and strategic business decisions, building models that are not just accurate, but interpretable and scalable.
+                        </p>
+<p>
+                            With a strong foundation in statistical analysis and advanced computational techniques, I thrive in environments where data presents both a challenge and an opportunity for innovation.
+                        </p>
+</div>
+<div class="grid grid-cols-2 gap-6 mt-10 border-t border-outline-variant/30 pt-10">
+<div>
+<div class="font-display-lg text-headline-lg text-primary mb-2">98%</div>
+<div class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider">Model Accuracy<br/>Average</div>
+</div>
+<div>
+<div class="font-display-lg text-headline-lg text-primary mb-2">5+</div>
+<div class="font-label-sm text-label-sm uppercase text-on-surface-variant tracking-wider">Years Applied<br/>Experience</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop bg-surface-container-low/30 border-y border-outline-variant/10" id="projects">
+<div class="mb-16">
+<h2 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-4">Case Studies</h2>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Applied Intelligence</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Project 1 -->
+<div class="glass-panel rounded-xl overflow-hidden group flex flex-col h-full hover:-translate-y-2 transition-transform duration-300">
+<div class="h-48 border-b border-outline-variant/30 relative overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity group-hover:scale-105 duration-500" data-alt="Abstract data visualization representing predictive retail analytics. A complex, interconnected web of nodes and lines over a deep dark blue background. Vibrant electric blue and teal highlights indicate data flow and predictive trends. Modern, clean, highly technical aesthetic suitable for a professional dashboard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_hs_Lnu8b1NXa-R2j_NyZKHgM7nYLm3Uog01IDmCddG8v4iDdkvmdn3OT6mjEFZbRKEJxZxuFLZk71ppXZj_TwPn9tO6yuE1FPPEmmeZK62uK6oq8_W9oCwQsOR5pnIFRUI7E7zyiVE1PoVr7aWgSM_z3E6YI9mYsYUHrfycnEGqEFk0ul8ZHGpLgYTowMDYo1p5LK8H-sd0u4ueWeQfpof7RZC4GkKkzKHBsTjs4nJoaqFEJxXT4"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<div class="flex gap-2 mb-4">
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-1 rounded-sm border border-outline-variant/50">Python</span>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-1 rounded-sm border border-outline-variant/50">SQL</span>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-1 rounded-sm border border-outline-variant/50">Scikit-learn</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3">Predictive Analytics for Retail</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-1">
+                            Developed a demand forecasting model utilizing historical sales data and external economic indicators, reducing inventory stockouts by 15%.
+                        </p>
+<div class="mt-auto border-t border-outline-variant/30 pt-4 flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-secondary font-medium tracking-widest uppercase">Metrics: +15% Efficiency</span>
+<a class="text-primary hover:text-primary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="glass-panel rounded-xl overflow-hidden group flex flex-col h-full hover:-translate-y-2 transition-transform duration-300">
+<div class="h-48 border-b border-outline-variant/30 relative overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity group-hover:scale-105 duration-500" data-alt="A stylized visualization of a convolutional neural network architecture. Layers of glowing artificial neurons connected by fine synapses set against a slate gray void. The nodes glow with cyan and deep blue light, indicating active image processing pathways. Minimalist, scientific, and highly detailed." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1nBRUafbQynaUQQ6R2D-JLkj0XM9PX_8paaNZ7rKGEKRVJ0Op_G60QZT_oh1y8PNo9rFPl-xmAwyVyNTlChAxMS6CGVEz1bDyN66DDz_KP-VDhGaTh_nipKa91FVaL8DKdnuMnrn0zBPNk-KLt7LGYkAilw9FFTCpKkrLjG1xsN3Ybv2SvOOPTapW4rJbDHkiNKhrWJ_dw8yHWQk8jLas3UAkLTuz0kGO9YjrrmhwuQLtvemXsKe6"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<div class="flex gap-2 mb-4">
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-1 rounded-sm border border-outline-variant/50">PyTorch</span>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-1 rounded-sm border border-outline-variant/50">CV2</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3">Neural Net for Image Recognition</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-1">
+                            Designed and trained a custom CNN architecture to classify manufacturing defects in real-time edge environments with high precision.
+                        </p>
+<div class="mt-auto border-t border-outline-variant/30 pt-4 flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-secondary font-medium tracking-widest uppercase">Metrics: 99.2% Recall</span>
+<a class="text-primary hover:text-primary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="glass-panel rounded-xl overflow-hidden group flex flex-col h-full hover:-translate-y-2 transition-transform duration-300">
+<div class="h-48 border-b border-outline-variant/30 relative overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity group-hover:scale-105 duration-500" data-alt="A sophisticated geographic heat map visualization showing global climate data trends. The map is rendered in pointillist style using small dots against a dark canvas. Hotspots are highlighted in striking electric blues and teals, avoiding traditional red/orange heatmaps to fit a cool tech aesthetic. Professional and rigorous." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWb9m3E24XV6FiZXLredzpF0qWIzP_sOqlmosVQPUu0JiERZA3EIxSdATDMTnZ64hy_pp2dmrDz4ouSuGRGg9q1fqXkF5x1L1L96J68iFsr4OOuH9LgrbrPNiPPAhPUSKeFL840fD-jsNtzGmuJRZaw1q5KJHryLI6nPLIfB7l3CBv-Y8I36BNwG-vnfVUB18IFBMDqWo4Hljzmtdcho58_sj7RgrZ0YFscFF3Gx1UyiMMCkUd3v7X"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<div class="flex gap-2 mb-4">
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-1 rounded-sm border border-outline-variant/50">R</span>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-1 rounded-sm border border-outline-variant/50">Tableau</span>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-1 rounded-sm border border-outline-variant/50">Spark</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-3">Global Climate Data Analysis</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-1">
+                            Aggregated and processed petabytes of satellite imagery to identify macro-trends in surface temperature variations over a decade.
+                        </p>
+<div class="mt-auto border-t border-outline-variant/30 pt-4 flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-secondary font-medium tracking-widest uppercase">Metrics: 10TB Processed</span>
+<a class="text-primary hover:text-primary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop" id="skills">
+<div class="text-center mb-16">
+<h2 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-4">Core Competencies</h2>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Technical Stack</h3>
+</div>
+<div class="max-w-4xl mx-auto glass-panel p-8 md:p-12 rounded-xl">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<!-- Column 1 -->
+<div class="space-y-4">
+<h4 class="font-label-sm text-label-sm text-secondary border-b border-outline-variant/50 pb-2 mb-4">Languages</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> Python
+                            </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> R
+                            </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> SQL
+                            </li>
+</ul>
+</div>
+<!-- Column 2 -->
+<div class="space-y-4">
+<h4 class="font-label-sm text-label-sm text-secondary border-b border-outline-variant/50 pb-2 mb-4">ML / Deep Learning</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> TensorFlow
+                            </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> PyTorch
+                            </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> Scikit-learn
+                            </li>
+</ul>
+</div>
+<!-- Column 3 -->
+<div class="space-y-4">
+<h4 class="font-label-sm text-label-sm text-secondary border-b border-outline-variant/50 pb-2 mb-4">Data Processing</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> Apache Spark
+                            </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> Pandas
+                            </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> Hadoop
+                            </li>
+</ul>
+</div>
+<!-- Column 4 -->
+<div class="space-y-4">
+<h4 class="font-label-sm text-label-sm text-secondary border-b border-outline-variant/50 pb-2 mb-4">Visualization</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> Tableau
+                            </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> PowerBI
+                            </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-outline text-[16px]">add_box</span> Matplotlib
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-24" id="contact">
+<div class="glass-panel rounded-xl p-8 md:p-16 text-center border-t-4 border-t-primary">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-6">Let's solve problems together.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">
+                    Currently open for new opportunities in data science and machine learning engineering. If you have a dataset that needs deciphering or a model that needs building, reach out.
+                </p>
+<div class="inline-flex flex-col items-center gap-6">
+<a class="font-display-lg text-headline-lg md:text-display-lg text-gradient break-all hover:opacity-80 transition-opacity" href="mailto:sn738991@gmail.com">
+                        sn738991@gmail.com
+                    </a>
+<div class="flex gap-4">
+<a class="px-6 py-2 border border-outline-variant rounded-DEFAULT text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" href="#">
+                            LinkedIn
+                        </a>
+<a class="px-6 py-2 border border-outline-variant rounded-DEFAULT text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" href="#">
+                            GitHub
+                        </a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="max-w-container-max mx-auto px-margin-desktop py-gutter flex flex-col md:flex-row justify-between items-center gap-base">
+<div class="font-headline-md text-headline-md text-on-surface focus:outline-none focus:ring-1 focus:ring-primary">
+                SHIVAM.DS
+            </div>
+<div class="font-label-sm text-label-sm text-secondary dark:text-secondary">
+                © 2024 SHIVAM BANJARA. ANALYTICAL RIGOR BY DESIGN.
+            </div>
+<nav class="flex gap-4">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors focus:outline-none focus:ring-1 focus:ring-primary" href="#">LinkedIn</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors focus:outline-none focus:ring-1 focus:ring-primary" href="#">GitHub</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors focus:outline-none focus:ring-1 focus:ring-primary" href="#">Kaggle</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors focus:outline-none focus:ring-1 focus:ring-primary" href="#">ResearchGate</a>
+</nav>
+</div>
+</footer>
+</body></html>
